@@ -12,6 +12,7 @@ from .models import (
     IngestResult,
     IngestStatus,
 )
+from .filtering import AlertFilter, FilterDecision, filter_event
 from .normalize import (
     NormalizationError,
     NormalizationResult,
@@ -40,11 +41,13 @@ from .severity import (
 __all__ = [
     "Alert",
     "AlertConfig",
+    "AlertFilter",
     "AlertOccurrence",
     "AlertQuery",
     "DEFAULT_PRIORITY_TO_SEVERITY",
     "IngestResult",
     "IngestStatus",
+    "FilterDecision",
     "NormalizationError",
     "NormalizationResult",
     "NormalizedDetectionEvent",
@@ -62,6 +65,7 @@ __all__ = [
     "normalize_revision",
     "normalize_sid",
     "normalize_timestamp",
+    "filter_event",
     "resolve_severity",
     "severity_rank",
 ]

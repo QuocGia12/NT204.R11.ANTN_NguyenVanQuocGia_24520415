@@ -31,8 +31,8 @@ def _normalize_string_set(values: Any, *, upper: bool = False) -> frozenset[str]
 class AlertConfig:
     """Validated configuration shared by Alert Manager and Report setup.
 
-    This is only the configuration layer.  Storage, normalization, filtering
-    and aggregation are implemented in later BT4 steps.
+    This is the configuration layer for normalization/filtering.  Storage,
+    aggregation and report generation are implemented in later BT4 steps.
     """
 
     priority_to_severity: Mapping[int, Severity | str] = field(
