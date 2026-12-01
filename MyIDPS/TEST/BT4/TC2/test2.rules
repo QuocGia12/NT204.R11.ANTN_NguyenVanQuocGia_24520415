@@ -1,0 +1,5 @@
+alert tcp any any -> any 1001 (msg:"TCP traffic to destination port 1001 detected"; sid:1000001; rev:1; priority:1;)
+alert tcp any any -> any 1002 (msg:"TCP traffic to destination port 1002 detected"; sid:1000002; rev:1; priority:2;)
+alert tcp any any -> any 1003 (msg:"TCP traffic to destination port 1003 detected"; sid:1000003; rev:1; priority:3;)
+alert tcp any any -> any 1004 (msg:"TCP traffic to destination port 1004 detected"; sid:1000004; rev:1; priority:4;)
+alert tcp any any -> any 1000 (msg:"TCP traffic to destination port 1000 detected"; sid:1000005; rev:1;)
