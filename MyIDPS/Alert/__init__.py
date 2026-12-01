@@ -13,6 +13,14 @@ from .models import (
     IngestStatus,
 )
 from .filtering import AlertFilter, FilterDecision, filter_event
+from .manager import AlertManager
+from .output import (
+    AlertOutput,
+    format_alert,
+    print_alert,
+    write_alert_jsonl,
+    write_alert_text,
+)
 from .repository import AlertRepository
 from .normalize import (
     NormalizationError,
@@ -43,6 +51,8 @@ __all__ = [
     "Alert",
     "AlertConfig",
     "AlertFilter",
+    "AlertManager",
+    "AlertOutput",
     "AlertRepository",
     "AlertOccurrence",
     "AlertQuery",
@@ -68,6 +78,10 @@ __all__ = [
     "normalize_sid",
     "normalize_timestamp",
     "filter_event",
+    "format_alert",
+    "print_alert",
+    "write_alert_jsonl",
+    "write_alert_text",
     "resolve_severity",
     "severity_rank",
 ]
