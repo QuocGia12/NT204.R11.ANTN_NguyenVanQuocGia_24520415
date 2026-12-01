@@ -13,6 +13,7 @@ from .models import (
     IngestStatus,
 )
 from .filtering import AlertFilter, FilterDecision, filter_event
+from .repository import AlertRepository
 from .normalize import (
     NormalizationError,
     NormalizationResult,
@@ -42,6 +43,7 @@ __all__ = [
     "Alert",
     "AlertConfig",
     "AlertFilter",
+    "AlertRepository",
     "AlertOccurrence",
     "AlertQuery",
     "DEFAULT_PRIORITY_TO_SEVERITY",
