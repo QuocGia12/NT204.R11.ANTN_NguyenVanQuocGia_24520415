@@ -1,0 +1,23 @@
+IDS SECURITY REPORT
+Period: 2026-12-01T00:00:00Z -> 2026-12-02T00:00:00Z
+Total alert groups: 2
+Total count: 2
+Severity: Critical=1 | High=1 | Medium=0 | Low=0
+Top SID
+  1000001: 1
+  1000002: 1
+Top classtype
+  UNKNOWN: 2
+Top source IP
+  10.0.0.1: 2
+Top destination IP
+  10.0.0.2: 2
+Transport protocol
+  TCP: 1
+  UDP: 1
+Application protocol
+  DNS: 1
+  HTTP: 1
+Alerts by time
+  2026-12-01T16:00:00Z: 1
+  2026-12-01T17:00:00Z: 1
