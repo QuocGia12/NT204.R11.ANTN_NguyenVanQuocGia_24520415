@@ -1,0 +1,2 @@
+[CRITICAL] A55cc31d16ae349aa9eed1fcfd575dd2a SID=1000001 10.0.0.1 -> 10.0.0.2 TCP count=1 last_seen=2026-12-01T16:32:00.000000Z msg=HTTP traffic detected
+[HIGH] Ad3b19957260947a8adef56917ff8645f SID=1000002 10.0.0.1 -> 10.0.0.2 UDP count=1 last_seen=2026-12-01T17:01:00.000000Z msg=DNS traffic detected
