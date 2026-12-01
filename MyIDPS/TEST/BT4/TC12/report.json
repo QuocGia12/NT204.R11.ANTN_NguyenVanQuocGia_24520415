@@ -1,0 +1,74 @@
+{
+  "period": {
+    "from": "2026-11-15T00:00:00Z",
+    "to": "2026-12-16T00:00Z"
+  },
+  "summary": {
+    "total_alerts": 5,
+    "total_count": 5
+  },
+  "severity_distribution": {
+    "CRITICAL": 1,
+    "HIGH": 1,
+    "MEDIUM": 1,
+    "LOW": 2
+  },
+  "top_sids": [
+    {
+      "sid": 1000001,
+      "count": 1
+    },
+    {
+      "sid": 1000002,
+      "count": 1
+    },
+    {
+      "sid": 1000003,
+      "count": 1
+    },
+    {
+      "sid": 1000004,
+      "count": 1
+    },
+    {
+      "sid": 1000005,
+      "count": 1
+    }
+  ],
+  "top_classtypes": [
+    {
+      "classtype": "UNKNOWN",
+      "count": 5
+    }
+  ],
+  "top_source_ips": [
+    {
+      "src_ip": "127.0.0.1",
+      "count": 5
+    }
+  ],
+  "top_destination_ips": [
+    {
+      "dst_ip": "127.0.0.1",
+      "count": 5
+    }
+  ],
+  "transport_protocols": [
+    {
+      "protocol": "TCP",
+      "count": 5
+    }
+  ],
+  "application_protocols": [
+    {
+      "application_protocol": "UNKNOWN",
+      "count": 5
+    }
+  ],
+  "time_series": [
+    {
+      "timestamp": "2026-12-01T20:00:00Z",
+      "count": 5
+    }
+  ]
+}
