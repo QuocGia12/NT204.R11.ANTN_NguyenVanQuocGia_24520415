@@ -66,6 +66,7 @@ def process_packet(
     packet_context = parsed_packet["context"]
     rule_matcher = matcher or RuleMatcher()
     candidate_rules = repository.candidates(packet_context)
+
     for event in rule_matcher.match_events(packet_context, candidate_rules):
         write_event(output_detection, event.to_dict())
 
