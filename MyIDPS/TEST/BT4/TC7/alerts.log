@@ -1,0 +1,6 @@
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=1 last_seen=2026-12-01T16:08:02.086107Z msg=HTTP traffic detected
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=2 last_seen=2026-12-01T16:08:02.086185Z msg=HTTP traffic detected
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=3 last_seen=2026-12-01T16:08:02.086209Z msg=HTTP traffic detected
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=4 last_seen=2026-12-01T16:08:02.089785Z msg=HTTP traffic detected
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=5 last_seen=2026-12-01T16:08:02.090011Z msg=HTTP traffic detected
+[LOW] A2870b1c41bbf4c5fb975b8ae3a3b0d73 SID=1000001 127.0.0.1:50942 -> 127.0.0.1:80 TCP count=6 last_seen=2026-12-01T16:08:02.092517Z msg=HTTP traffic detected
