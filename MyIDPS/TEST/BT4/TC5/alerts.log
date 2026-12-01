@@ -1,0 +1,4 @@
+[LOW] Aa1e6e6ab2f944f86a9d05f9332e2efc0 SID=1000005 127.0.0.1:53100 -> 127.0.0.1:1000 TCP count=1 last_seen=2026-12-01T15:45:35.718781Z msg=TCP traffic to destination port 1000 detected
+[HIGH] Aeb47776d49e94ea7adac68365f433839 SID=1000002 127.0.0.1:36028 -> 127.0.0.1:1002 TCP count=1 last_seen=2026-12-01T15:45:38.336528Z msg=TCP traffic to destination port 1002 detected
+[MEDIUM] Aaf8840618ddd4a5986af2a60ba2037cb SID=1000003 127.0.0.1:49744 -> 127.0.0.1:1003 TCP count=1 last_seen=2026-12-01T15:45:39.333710Z msg=TCP traffic to destination port 1003 detected
+[LOW] A04fb69a4e132433584d636b4d11bb18a SID=1000004 127.0.0.1:58640 -> 127.0.0.1:1004 TCP count=1 last_seen=2026-12-01T15:45:40.591511Z msg=TCP traffic to destination port 1004 detected
