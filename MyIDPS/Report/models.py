@@ -11,7 +11,7 @@ except ImportError:  # Support ``cd MyIDPS && python3`` imports.
 
 @dataclass(frozen=True)
 class ReportPeriod:
-    """UTC period contract; parsing and timezone conversion come later."""
+    """UTC period contract used by the report CLI and generator."""
 
     from_time: str
     to_time: str
@@ -26,7 +26,7 @@ class ReportPeriod:
 
 @dataclass(frozen=True)
 class ReportRequest:
-    """Inputs accepted by a future Report Generator."""
+    """Filters and presentation options accepted by ReportGenerator."""
 
     period: ReportPeriod
     filters: AlertQuery = field(default_factory=AlertQuery)
